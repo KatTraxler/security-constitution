@@ -54,3 +54,16 @@ These principles govern how a verdict is reached, independent of any particular 
 - **Treat multipliers as evidence, not inheritance.** A severity multiplier is a potential
   test for a candidate, active only when the candidate carries independent evidence for the
   corresponding Signal.
+
+## License
+
+Dual-licensed so each kind of material carries the license that fits it best:
+
+- **Prose and documentation** (the constitution, the Markdown registers, the READMEs) —
+  [Creative Commons Attribution 4.0 International](LICENSE-CC-BY-4.0) (CC BY 4.0). Adapt and
+  redistribute freely, with attribution.
+- **Structured data and code** (the JSON register mirrors, any scripts) —
+  [Apache License 2.0](LICENSE-APACHE-2.0), which adds an explicit patent grant.
+
+See [`LICENSE`](LICENSE) for the full summary. Please credit "Kat Traxler, Security
+Constitution" with a link back to this repository.

@@ -1,0 +1,26 @@
+# License
+
+Copyright (c) 2026 Kat Traxler.
+
+This project is dual-licensed so that each kind of material carries the license
+that fits it best:
+
+- **Prose and documentation** — the Security Constitution, the Markdown
+  registers, the READMEs, and any other written text — are licensed under the
+  **Creative Commons Attribution 4.0 International License (CC BY 4.0)**. You may
+  share and adapt this material for any purpose, including commercially, as long
+  as you give appropriate credit. See [`LICENSE-CC-BY-4.0`](LICENSE-CC-BY-4.0) or
+  <https://creativecommons.org/licenses/by/4.0/>.
+
+- **Structured data and code** — the JSON register mirrors under
+  `phase 1 - taxonomy/json/` and any scripts or machine-readable artifacts — are
+  licensed under the **Apache License, Version 2.0**, which includes an explicit
+  patent grant. See [`LICENSE-APACHE-2.0`](LICENSE-APACHE-2.0) or
+  <https://www.apache.org/licenses/LICENSE-2.0>.
+
+When in doubt about a given file: if it is something you read (`.md`, prose), it
+is CC BY 4.0; if it is something a machine parses (`.json`, code), it is
+Apache-2.0.
+
+Attribution for the prose should credit "Kat Traxler, Security Constitution"
+with a link back to this repository.
